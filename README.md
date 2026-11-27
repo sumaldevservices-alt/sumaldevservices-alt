@@ -1,0 +1,155 @@
+<div align="center">
+
+  <!-- Typing Header -->
+  <a href="https://github.com/sumaldevservices-alt">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00D2FF&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Sumal+%F0%9F%91%8B;Backend+%26+Automation+Engineer+%E2%9A%A1;Python+%E2%80%A2+Telethon+%E2%80%A2+APIs+%E2%80%A2+Payment+Systems;Building+High-Speed+Telegram+Bots+%26+Services" alt="Typing SVG" />
+  </a>
+
+  <p align="center">
+    <b>Backend Developer</b> specialized in <b>Python</b>, <b>Telegram Bot Architectures</b>, and <b>Automated Payment Verification Systems</b>.
+  </p>
+
+  <!-- Badges -->
+  <p align="center">
+    <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/Telethon-v1.36%2B-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Telethon" />
+    <img src="https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+    <img src="https://img.shields.io/badge/Linux-Ubuntu%20VPS-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+    <img src="https://img.shields.io/badge/Fintech-UPI%20%26%20FamPay-00C853?style=for-the-badge&logo=cashapp&logoColor=white" alt="UPI" />
+  </p>
+
+</div>
+
+---
+
+### 🚀 About Me
+
+```yaml
+Name: Sumal
+Role: Backend & Automation Specialist
+Focus: Telegram Bots, Payment Verification Gateways, REST APIs
+Passions: Zero-downtime microservices, high-throughput asynchronous design
+Architecture: Event-driven systems, AsyncIO, Multi-session concurrency
+Status: Open for collaborations & high-impact automation projects
+```
+
+- ⚡ **What I do:** I architect fast, resilient backend workflows, interactive userbots, and financial transaction verification gateways.
+- 🔧 **Core Stack:** Python (AsyncIO, Telethon, Flask, FastAPI), Systemd/Docker deployment, IMAP protocol automation, and RESTful APIs.
+- 🛡️ **Reliability First:** Every project is built with anti-flood safeguards, duplicate transaction protection, strict credential isolation, and automated CI pipelines.
+
+---
+
+### 🛠️ Tech Stack & Skills
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=python,flask,fastapi,docker,linux,bash,git,github,githubactions,sqlite,postgres,redis,nginx,postman&theme=dark" alt="Tech Stack" />
+
+</div>
+
+<br/>
+
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Languages & Runtimes** | Python 3.10+, Bash, SQL |
+| **Frameworks & Libraries** | Telethon (MTProto), Flask, FastAPI, Requests, AsyncIO, Pyrogram |
+| **DevOps & Infrastructure** | Docker, Docker Compose, Ubuntu Linux, Systemd Daemons, Nginx |
+| **Payment & Integration** | FamPay Verification, UPI Scanning, IMAP Email Engine, Webhooks, HMAC |
+| **Data & Storage** | SQLite, PostgreSQL, Redis Caching, JSON Stores |
+
+---
+
+### 🌟 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">
+        <a href="https://github.com/sumaldevservices-alt/TG-UserBot">🤖 TG-USERBOT-PRO</a>
+      </h3>
+      <p>
+        Production-ready Telegram Userbot engineered with <b>Telethon</b>. Includes <b>54+ commands</b>, dual-session architecture (local SQLite + stateless string session), anti-delete protection buffer, real-time spam defender, and audio conversion studio.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/Telethon-Async-0088cc?style=flat-square" />
+        <img src="https://img.shields.io/badge/Docker-Ready-2496ED?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">
+        <a href="https://github.com/sumaldevservices-alt/fampay-verification-engine">⚡ FamPay & UPI Verification Engine</a>
+      </h3>
+      <p>
+        High-throughput automated payment gateway gateway featuring <b>concurrent IMAP scanning</b>, intelligent caching, secure UTR extraction, anti-replay guards, and real-time Telegram / Webhook dispatch.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-Flask-black?style=flat-square" />
+        <img src="https://img.shields.io/badge/Fintech-UPI%2FFamPay-green?style=flat-square" />
+        <img src="https://img.shields.io/badge/Security-HMAC%20SHA256-orange?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">
+        <a href="https://github.com/sumaldevservices-alt/spam-protector-bot">🛡️ Spam Protector Bot</a>
+      </h3>
+      <p>
+        Intelligent group security and moderation system designed to detect flood raids, filter malicious spam patterns, and maintain group cleanliness automatically.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Security-AntiSpam-red?style=flat-square" />
+        <img src="https://img.shields.io/badge/Telegram-Bot-blue?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">
+        ⚙️ Custom Automation & APIs
+      </h3>
+      <p>
+        Tailored microservices, web scrapers, reverse proxy integrations, and custom notification systems built for client reliability and 24/7 uptime.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Microservices-REST-informational?style=flat-square" />
+        <img src="https://img.shields.io/badge/Uptime-24%2F7-brightgreen?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+
+  <img src="https://github-readme-stats.vercel.app/api?username=sumaldevservices-alt&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d2ff&icon_color=00d2ff&text_color=c9d1d9" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumaldevservices-alt&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d2ff&text_color=c9d1d9" alt="Top Languages" height="165" />
+
+  <br/><br/>
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sumaldevservices-alt&theme=tokyonight&hide_border=true&background=0d1117&ring=00d2ff&fire=00d2ff&currStreakLabel=00d2ff" alt="GitHub Streak" />
+
+</div>
+
+---
+
+### 🤝 Connect & Collaborate
+
+<div align="center">
+
+  <a href="https://github.com/sumaldevservices-alt">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://t.me/">
+    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+
+</div>
+
+<br/>
+
+<div align="center">
+  <sub>⚡ Designed & Maintained by <b>Sumal Dev Services</b> ⚡</sub>
+</div>

@@ -133,14 +133,15 @@ Status: Open for collaborations & high-impact automation projects
     </td>
     <td width="50%" valign="top">
       <h3 align="center">
-        ⚙️ Custom Automation & APIs
+        <a href="https://github.com/sumaldevservices-alt/maxx-store-bot">🛍️ Maxx Store Bot</a>
       </h3>
       <p>
-        Tailored microservices, web scrapers, reverse proxy integrations, and custom notification systems built for client reliability and 24/7 uptime.
+        Zero-fee automated Telegram digital store bot with dynamic UPI QR generation, instant 3-second bank gateway verification, atomic anti-replay protection, and auto-stock delivery.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Microservices-REST-informational?style=flat-square" />
-        <img src="https://img.shields.io/badge/Uptime-24%2F7-brightgreen?style=flat-square" />
+        <img src="https://img.shields.io/badge/Python-PTB%20v22-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/UPI-AutoVerify-00C853?style=flat-square" />
+        <img src="https://img.shields.io/badge/SQLite-WAL-003B57?style=flat-square" />
       </p>
     </td>
   </tr>

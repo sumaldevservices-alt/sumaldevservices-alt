@@ -81,7 +81,7 @@ Status: Open for collaborations & high-impact automation projects
         <a href="https://github.com/sumaldevservices-alt/fampay-verification-engine">⚡ FamPay & UPI Verification Engine</a>
       </h3>
       <p>
-        High-throughput automated payment gateway gateway featuring <b>concurrent IMAP scanning</b>, intelligent caching, secure UTR extraction, anti-replay guards, and real-time Telegram / Webhook dispatch.
+        High-throughput automated payment gateway featuring <b>concurrent IMAP scanning</b>, intelligent caching, secure UTR extraction, anti-replay guards, and real-time Telegram / Webhook dispatch.
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Python-Flask-black?style=flat-square" />
@@ -93,14 +93,42 @@ Status: Open for collaborations & high-impact automation projects
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">
+        <a href="https://github.com/sumaldevservices-alt/upi-payment-toolkit">💳 UPI Payment Toolkit</a>
+      </h3>
+      <p>
+        High-performance Python library & FastAPI microservice for generating NPCI-compliant UPI payment URIs, app intent deep links (PhonePe, GPay, Paytm, CRED), dynamic QR codes, and strict 12-digit UTR validation.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/FastAPI-REST-009688?style=flat-square" />
+        <img src="https://img.shields.io/badge/UPI-NPCI%20Spec-00C853?style=flat-square" />
+        <img src="https://img.shields.io/badge/Docker-Ready-2496ED?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">
+        <a href="https://github.com/sumaldevservices-alt/tg-session-toolkit">🔐 Telegram Session Toolkit</a>
+      </h3>
+      <p>
+        Zero-dependency, privacy-first MTProto StringSession decoder, DC resolver, and 256-bit auth key validator supporting both <b>Telethon</b> and <b>Pyrogram</b> with developer CLI & JSON exports.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Telethon-V1-0088cc?style=flat-square" />
+        <img src="https://img.shields.io/badge/Pyrogram-V2-2496ED?style=flat-square" />
+        <img src="https://img.shields.io/badge/Security-Offline%20Only-brightgreen?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">
         <a href="https://github.com/sumaldevservices-alt/spam-protector-bot">🛡️ Spam Protector Bot</a>
       </h3>
       <p>
-        Intelligent group security and moderation system designed to detect flood raids, filter malicious spam patterns, and maintain group cleanliness automatically.
+        Enterprise-ready group security & moderation engine with PostgreSQL async persistence, Redis-backed rate limiting, auto raid defense, and UPI billing monetization.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Security-AntiSpam-red?style=flat-square" />
-        <img src="https://img.shields.io/badge/Telegram-Bot-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/PostgreSQL-Async-336791?style=flat-square" />
+        <img src="https://img.shields.io/badge/Redis-RateLimit-DC382D?style=flat-square" />
       </p>
     </td>
     <td width="50%" valign="top">

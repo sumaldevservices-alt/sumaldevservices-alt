@@ -18,8 +18,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            assets/github-contribution-grid-snake.svg
-            assets/github-contribution-grid-snake-dark.svg?palette=github-dark
+            assets/github-contribution-grid-snake.svg?color_snake=%23a855f7&color_dots=%23ede9fe,%23ddd6fe,%23c4b5fd,%23a78bfa,%237c3aed
+            assets/github-contribution-grid-snake-dark.svg?color_snake=%23c084fc&color_dots=%231e1b4b,%23312e81,%236d28d9,%23a855f7,%23e9d5ff
 
       - name: Commit updated snake
         run: |

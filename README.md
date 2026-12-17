@@ -1,7 +1,7 @@
+<!-- ================= ANIMATED HERO ================= -->
 <div align="center">
 
-  <!-- Animated Wave Header -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=11,15,20,24,30&height=220&section=header&text=Sumal%20Dev%20Services&fontSize=42&fontAlignY=38&desc=%E2%9A%A1%20Backend%20Architect%20%7C%20Telegram%20Engine%20%7C%20Automated%20Payment%20Gateways&descAlignY=60&descAlign=50&animation=twinkling" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=11,15,20,24,30&height=230&section=header&text=Sumal%20Dev%20Services&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=%E2%9A%A1%20Backend%20Architect%20%7C%20Telegram%20Engine%20%7C%20Automated%20Payment%20Gateways&descAlignY=58&descAlign=50&animation=twinkling" width="100%" alt="Header Banner" />
 
   <h2>
     Hey there! I'm Sumal <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="34" height="34" />
@@ -9,12 +9,18 @@
 
   <!-- Animated Typing Header -->
   <a href="https://github.com/sumaldevservices-alt">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D2FF&center=true&vCenter=true&width=650&lines=%E2%9A%A1+Backend+%26+Automation+Engineer;%F0%9F%9A%80+Telegram+Bots+%26+High-Speed+Userbots;%F0%9F%92%B3+Automated+UPI+%26+FamPay+Payment+Engines;%F0%9F%9B%A1%EF%B8%8F+Zero-Downtime+Microservices+%2B+Security" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00D2FF&center=true&vCenter=true&width=680&lines=%E2%9A%A1+Backend+%26+Automation+Engineer;%F0%9F%9A%80+Telegram+Bots+%26+High-Speed+Userbots;%F0%9F%92%B3+Automated+UPI+%26+FamPay+Payment+Engines;%F0%9F%9B%A1%EF%B8%8F+Zero-Downtime+Microservices+%2B+Security;%F0%9F%94%A5+Always+Shipping+Something+New" alt="Typing SVG" />
   </a>
 
-  <p align="center">
+  <p>
     <b>Backend Developer</b> specialized in <b>Python</b>, <b>Telegram Bot Architectures</b>, and <b>Automated Payment Verification Systems</b>.
   </p>
+
+  <!-- Live Counters -->
+  <img src="https://komarev.com/ghpvc/?username=sumaldevservices-alt&label=Profile%20Views&color=00d2ff&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/sumaldevservices-alt?label=Followers&style=for-the-badge&color=00d2ff&logo=github" alt="Followers" />
+
+  <br/><br/>
 
   <!-- Badges -->
   <p align="center">
@@ -27,27 +33,11 @@
 
 </div>
 
-<!-- Animated Contribution Snake Section -->
-<div align="center">
-  <br/>
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="2" alt="Divider" />
-  <br/><br/>
-  <h3>
-    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="26" height="26" alt="Laptop" />
-    Contribution Activity Snake
-    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="26" height="26" alt="Rocket" />
-  </h3>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumaldevservices-alt/sumaldevservices-alt/main/assets/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumaldevservices-alt/sumaldevservices-alt/main/assets/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/sumaldevservices-alt/sumaldevservices-alt/main/assets/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
-  <br/>
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="2" alt="Divider" />
-</div>
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="2" alt="Divider" />
 
 <br/>
 
+<!-- ================= ABOUT ME ================= -->
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="22" height="22" alt="Lightning" /> About Me
 
 ```yaml
@@ -62,9 +52,12 @@ Status: Open for collaborations & high-impact automation projects
 - ⚡ **What I do:** I architect fast, resilient backend workflows, interactive userbots, and financial transaction verification gateways.
 - 🔧 **Core Stack:** Python (AsyncIO, Telethon, Flask, FastAPI), Systemd/Docker deployment, IMAP protocol automation, and RESTful APIs.
 - 🛡️ **Reliability First:** Every project is built with anti-flood safeguards, duplicate transaction protection, strict credential isolation, and automated CI pipelines.
+- 🌱 **Currently:** Building payment-verification engines and polishing public developer toolkits.
+- 📫 **Reach me:** Open an issue on any repo and let's talk.
 
----
+<br/>
 
+<!-- ================= TECH STACK ================= -->
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="22" height="22" alt="Robot" /> Tech Stack & Skills
 
 <div align="center">
@@ -83,8 +76,9 @@ Status: Open for collaborations & high-impact automation projects
 | **Payment & Integration** | FamPay Verification, UPI Scanning, IMAP Email Engine, Webhooks, HMAC |
 | **Data & Storage** | SQLite, PostgreSQL, Redis Caching, JSON Stores |
 
----
+<br/>
 
+<!-- ================= FEATURED PROJECTS ================= -->
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="22" height="22" alt="Rocket" /> Featured Projects
 
 <table>
@@ -173,18 +167,45 @@ Status: Open for collaborations & high-impact automation projects
   </tr>
 </table>
 
----
+<br/>
 
+<!-- ================= ANIMATED SNAKE ================= -->
+<div align="center">
+  <h3>
+    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="26" height="26" alt="Laptop" />
+    Contribution Activity Snake
+    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="26" height="26" alt="Rocket" />
+  </h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumaldevservices-alt/sumaldevservices-alt/main/assets/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumaldevservices-alt/sumaldevservices-alt/main/assets/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/sumaldevservices-alt/sumaldevservices-alt/main/assets/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="2" alt="Divider" />
+
+<br/>
+
+<!-- ================= ANALYTICS ================= -->
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Glowing%20Star.png" width="22" height="22" alt="Star" /> Activity & Performance Analytics
 
 <div align="center">
+
+  <img src="https://github-profile-trophy.vercel.app/?username=sumaldevservices-alt&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=7" alt="Trophies" />
+
+  <br/><br/>
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sumaldevservices-alt&theme=tokyonight" alt="Profile Summary" />
+
+  <br/><br/>
 
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sumaldevservices-alt&theme=tokyo-night&area=true&hide_border=true&bg_color=0d1117&color=00d2ff&line=00d2ff&point=00e5ff" alt="Activity Graph" width="100%" />
 
   <br/><br/>
 
-  <img src="https://github-readme-stats.vercel.app/api?username=sumaldevservices-alt&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d2ff&icon_color=00d2ff&text_color=c9d1d9" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumaldevservices-alt&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d2ff&text_color=c9d1d9" alt="Top Languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sumaldevservices-alt&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=00d2ff&icon_color=00d2ff&text_color=c9d1d9" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumaldevservices-alt&layout=compact&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=00d2ff&text_color=c9d1d9" alt="Top Languages" height="165" />
 
   <br/><br/>
 
@@ -192,7 +213,10 @@ Status: Open for collaborations & high-impact automation projects
 
 </div>
 
----
+<br/>
+
+<!-- ================= CONNECT ================= -->
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="2" alt="Divider" />
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="22" height="22" alt="Handshake" /> Connect & Collaborate
 
@@ -206,11 +230,17 @@ Status: Open for collaborations & high-impact automation projects
     <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
 
+  <br/><br/>
+
+  <a href="https://github.com/sumaldevservices-alt">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00D2FF&center=true&vCenter=true&width=540&lines=Thanks+for+stopping+by!;Let's+build+something+fast+%26+reliable;Open+an+issue+or+drop+a+star+%E2%AD%90" alt="Footer Typing" />
+  </a>
+
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=11,15,20,24,30&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=11,15,20,24,30&height=110&section=footer&animation=fadeIn" width="100%" alt="Footer Wave" />
   <sub>⚡ Designed & Maintained by <b>Sumal Dev Services</b> ⚡</sub>
 </div>

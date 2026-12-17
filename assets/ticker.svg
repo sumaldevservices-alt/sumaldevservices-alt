@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="60" viewBox="0 0 1280 60">
+  <defs>
+    <linearGradient id="txt" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset="0.5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0b1020" stop-opacity="1"/>
+      <stop offset="0.1" stop-color="#0b1020" stop-opacity="0"/>
+      <stop offset="0.9" stop-color="#0b1020" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0b1020" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#6366f1" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#ec4899" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="20" y="0" width="1240" height="60"/></clipPath>
+  </defs>
+  <rect width="1280" height="60" rx="16" fill="#0b1020"/>
+  <g clip-path="url(#clip)">
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" letter-spacing="3" fill="url(#txt)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1280 0" dur="22s" repeatCount="indefinite"/>
+      <text x="0" y="37" textLength="1280" lengthAdjust="spacing">PYTHON ✦ ASYNCIO ✦ TELETHON ✦ FASTAPI ✦ DOCKER ✦ POSTGRESQL ✦ REDIS ✦ NGINX ✦ SYSTEMD ✦ UPI ✦ IMAP ✦ WEBHOOKS ✦</text>
+      <text x="1280" y="37" textLength="1280" lengthAdjust="spacing">PYTHON ✦ ASYNCIO ✦ TELETHON ✦ FASTAPI ✦ DOCKER ✦ POSTGRESQL ✦ REDIS ✦ NGINX ✦ SYSTEMD ✦ UPI ✦ IMAP ✦ WEBHOOKS ✦</text>
+    </g>
+  </g>
+  <rect width="1280" height="60" rx="16" fill="url(#fade)"/>
+  <rect x="20" y="0" width="1240" height="1" fill="url(#edge)"/>
+  <rect x="20" y="59" width="1240" height="1" fill="url(#edge)"/>
+</svg>

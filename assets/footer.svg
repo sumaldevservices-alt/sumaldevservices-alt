@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="150" viewBox="0 0 1280 150">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#070b16"/>
+      <stop offset="0.5" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#0d0b1f"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c084fc">
+        <animate attributeName="stop-color" values="#c084fc;#22d3ee;#f472b6;#c084fc" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.5" stop-color="#f472b6">
+        <animate attributeName="stop-color" values="#f472b6;#a855f7;#22d3ee;#f472b6" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#22d3ee">
+        <animate attributeName="stop-color" values="#22d3ee;#f472b6;#c084fc;#22d3ee" dur="9s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="0.85" stop-color="#ec4899" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ec4899" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="b1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="b2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur30" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <clipPath id="frame"><rect width="1280" height="150" rx="24"/></clipPath>
+    <clipPath id="lineclip"><rect x="0" y="0" width="1280" height="6"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="150" fill="url(#bg)"/>
+
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 80 -10; 0 0" dur="11s" repeatCount="indefinite"/>
+      <ellipse cx="300" cy="130" rx="340" ry="120" fill="url(#b1)" filter="url(#blur30)"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; -80 10; 0 0" dur="13s" repeatCount="indefinite"/>
+      <ellipse cx="980" cy="20" rx="340" ry="120" fill="url(#b2)" filter="url(#blur30)"/>
+    </g>
+
+    <path fill="#0e1530" opacity="0.95" d="M0 104 C 220 78 420 128 640 104 C 860 80 1060 128 1280 104 V150 H0 Z">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 104 C 220 78 420 128 640 104 C 860 80 1060 128 1280 104 V150 H0 Z;M0 104 C 220 128 420 78 640 104 C 860 128 1060 78 1280 104 V150 H0 Z;M0 104 C 220 78 420 128 640 104 C 860 80 1060 128 1280 104 V150 H0 Z"/>
+    </path>
+
+    <text x="640" y="52" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="5" fill="url(#title)">SUMAL DEV SERVICES</text>
+    <text x="640" y="80" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="4" fill="#9fb0d0">BACKEND · AUTOMATION · FINTECH ENGINES</text>
+    <text x="640" y="124" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="2" fill="#e9d5ff">thanks for stopping by ✦</text>
+
+    <rect x="0" y="0" width="1280" height="4" fill="url(#line)"/>
+    <g clip-path="url(#lineclip)">
+      <rect x="-120" y="1" width="110" height="5" fill="#ffffff" opacity="0.85">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="1500 0" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1279" height="149" rx="24" fill="none" stroke="#312e81" stroke-opacity="0.9"/>
+</svg>

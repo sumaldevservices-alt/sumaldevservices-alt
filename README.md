@@ -38,6 +38,10 @@ status: open to collaborate
 - 🌱 **Currently:** shipping payment toolkits and public developer tools.
 - 📫 **Reach me:** open an issue on any repository.
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=660&lines=currently%3A+building+payment+verification+engines;currently%3A+polishing+LinkVault+%2B+CronPilot;currently%3A+shipping+public+developer+tools;currently%3A+open+to+collaborations+%E2%9C%A6" alt="Now" />
+</div>
+
 <br/>
 
 <div align="center">
@@ -65,6 +69,26 @@ status: open to collaborate
   <img src="https://img.shields.io/badge/Data-PostgreSQL%20%C2%B7%20Redis%20%C2%B7%20SQLite-ec4899?style=flat-square&labelColor=0f172a" alt="Data" />
   <img src="https://img.shields.io/badge/Security-HMAC%20%C2%B7%20Anti--Replay%20%C2%B7%20Isolation-22d3ee?style=flat-square&labelColor=0f172a" alt="Security" />
 
+  <br/>
+  <img src="https://img.shields.io/badge/AI%20%26%20Media-Gemini%20%C2%B7%20Streamlit%20%C2%B7%20yt--dlp%20%C2%B7%20MoviePy-22d3ee?style=flat-square&labelColor=0f172a" alt="AI and media" />
+  <img src="https://img.shields.io/badge/Types-Node%20%C2%B7%20TypeScript%20%C2%B7%20CLI-a855f7?style=flat-square&labelColor=0f172a" alt="Types" />
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/sumaldevservices-alt/sumaldevservices-alt/main/assets/services.svg" width="100%" alt="What I can build for you" />
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Ports-Telegram%20%C2%B7%20UPI%20%2B%20IMAP%20%C2%B7%20webhooks%20%C2%B7%20SQLite%20%2F%20PostgreSQL-22d3ee?style=flat-square&labelColor=0f172a" alt="Interfaces" />
+  <br/>
+  <img src="https://img.shields.io/badge/Ships%20with-Docker%20%C2%B7%20systemd%20%C2%B7%20CI%20%2B%20tests%20%C2%B7%20MIT%20license-a855f7?style=flat-square&labelColor=0f172a" alt="Ships with" />
+  <br/><br/>
+  <a href="https://github.com/sumaldevservices-alt?tab=repositories">
+    <img src="https://img.shields.io/badge/Have%20a%20bot%20idea%3F-Open%20an%20issue%20%E2%86%92-ec4899?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="Have a bot idea? Open an issue" />
+  </a>
 </div>
 
 <br/>
@@ -110,7 +134,37 @@ status: open to collaborate
       </a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/sumaldevservices-alt/LinkVault">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sumaldevservices-alt&repo=LinkVault&bg_color=0b1020&title_color=a855f7&icon_color=22d3ee&text_color=c9d1e8&border_color=312e81&border_radius=16" alt="LinkVault" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/sumaldevservices-alt/CronPilot">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sumaldevservices-alt&repo=CronPilot&bg_color=0b1020&title_color=a855f7&icon_color=22d3ee&text_color=c9d1e8&border_color=312e81&border_radius=16" alt="CronPilot" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/sumaldevservices-alt/devskills">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sumaldevservices-alt&repo=devskills&bg_color=0b1020&title_color=a855f7&icon_color=22d3ee&text_color=c9d1e8&border_color=312e81&border_radius=16" alt="DevSkills" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/sumaldevservices-alt/AuraStream">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sumaldevservices-alt&repo=AuraStream&bg_color=0b1020&title_color=a855f7&icon_color=22d3ee&text_color=c9d1e8&border_color=312e81&border_radius=16" alt="AuraStream" />
+      </a>
+    </td>
+  </tr>
 </table>
+
+<div align="center">
+  <a href="https://github.com/sumaldevservices-alt?tab=repositories">
+    <img src="https://img.shields.io/badge/See%20all%20repositories%20%E2%86%92-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="All repositories" />
+  </a>
+</div>
 
 <br/>
 

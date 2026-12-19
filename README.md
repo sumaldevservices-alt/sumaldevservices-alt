@@ -39,7 +39,7 @@ status: open to collaborate
 - 📫 **Reach me:** open an issue on any repository.
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=660&lines=currently%3A+building+payment+verification+engines;currently%3A+polishing+LinkVault+%2B+CronPilot;currently%3A+shipping+public+developer+tools;currently%3A+open+to+collaborations+%E2%9C%A6" alt="Now" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=660&lines=currently%3A+building+payment+verification+engines;currently%3A+building+Helix+%28AI+agent%29+%2B+dev+tools;currently%3A+shipping+public+developer+tools;currently%3A+open+to+collaborations+%E2%9C%A6" alt="Now" />
 </div>
 
 <br/>
@@ -100,8 +100,8 @@ status: open to collaborate
 <table align="center">
   <tr>
     <td align="center">
-      <a href="https://github.com/sumaldevservices-alt/TG-UserBot">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sumaldevservices-alt&repo=TG-UserBot&bg_color=0b1020&title_color=a855f7&icon_color=22d3ee&text_color=c9d1e8&border_color=312e81&border_radius=16" alt="TG-UserBot" />
+      <a href="https://github.com/sumaldevservices-alt/Helix">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sumaldevservices-alt&repo=Helix&bg_color=0b1020&title_color=a855f7&icon_color=22d3ee&text_color=c9d1e8&border_color=312e81&border_radius=16" alt="Helix" />
       </a>
     </td>
     <td align="center">
@@ -112,32 +112,8 @@ status: open to collaborate
   </tr>
   <tr>
     <td align="center">
-      <a href="https://github.com/sumaldevservices-alt/upi-payment-toolkit">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sumaldevservices-alt&repo=upi-payment-toolkit&bg_color=0b1020&title_color=a855f7&icon_color=22d3ee&text_color=c9d1e8&border_color=312e81&border_radius=16" alt="UPI Payment Toolkit" />
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/sumaldevservices-alt/tg-session-toolkit">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sumaldevservices-alt&repo=tg-session-toolkit&bg_color=0b1020&title_color=a855f7&icon_color=22d3ee&text_color=c9d1e8&border_color=312e81&border_radius=16" alt="Telegram Session Toolkit" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/sumaldevservices-alt/spam-protector-bot">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sumaldevservices-alt&repo=spam-protector-bot&bg_color=0b1020&title_color=a855f7&icon_color=22d3ee&text_color=c9d1e8&border_color=312e81&border_radius=16" alt="Spam Protector Bot" />
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/sumaldevservices-alt/maxx-store-bot">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sumaldevservices-alt&repo=maxx-store-bot&bg_color=0b1020&title_color=a855f7&icon_color=22d3ee&text_color=c9d1e8&border_color=312e81&border_radius=16" alt="Maxx Store Bot" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/sumaldevservices-alt/LinkVault">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sumaldevservices-alt&repo=LinkVault&bg_color=0b1020&title_color=a855f7&icon_color=22d3ee&text_color=c9d1e8&border_color=312e81&border_radius=16" alt="LinkVault" />
+      <a href="https://github.com/sumaldevservices-alt/nexus-agent-swarm">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sumaldevservices-alt&repo=nexus-agent-swarm&bg_color=0b1020&title_color=a855f7&icon_color=22d3ee&text_color=c9d1e8&border_color=312e81&border_radius=16" alt="Nexus Agent Swarm" />
       </a>
     </td>
     <td align="center">
@@ -148,13 +124,25 @@ status: open to collaborate
   </tr>
   <tr>
     <td align="center">
+      <a href="https://github.com/sumaldevservices-alt/LinkVault">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sumaldevservices-alt&repo=LinkVault&bg_color=0b1020&title_color=a855f7&icon_color=22d3ee&text_color=c9d1e8&border_color=312e81&border_radius=16" alt="LinkVault" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/sumaldevservices-alt/TG-UserBot">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sumaldevservices-alt&repo=TG-UserBot&bg_color=0b1020&title_color=a855f7&icon_color=22d3ee&text_color=c9d1e8&border_color=312e81&border_radius=16" alt="TG-UserBot" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
       <a href="https://github.com/sumaldevservices-alt/devskills">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=sumaldevservices-alt&repo=devskills&bg_color=0b1020&title_color=a855f7&icon_color=22d3ee&text_color=c9d1e8&border_color=312e81&border_radius=16" alt="DevSkills" />
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/sumaldevservices-alt/AuraStream">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sumaldevservices-alt&repo=AuraStream&bg_color=0b1020&title_color=a855f7&icon_color=22d3ee&text_color=c9d1e8&border_color=312e81&border_radius=16" alt="AuraStream" />
+      <a href="https://github.com/sumaldevservices-alt/upi-payment-toolkit">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=sumaldevservices-alt&repo=upi-payment-toolkit&bg_color=0b1020&title_color=a855f7&icon_color=22d3ee&text_color=c9d1e8&border_color=312e81&border_radius=16" alt="UPI Payment Toolkit" />
       </a>
     </td>
   </tr>
@@ -227,7 +215,7 @@ status: open to collaborate
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="GitHub" />
   </a>
   &nbsp;
-  <a href="https://t.me/">
+  <a href="https://github.com/sumaldevservices-alt">
     <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0f172a" alt="Telegram" />
   </a>
   &nbsp;
